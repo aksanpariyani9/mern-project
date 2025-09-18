@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+
+}
+
+/* Import the custom fonts if not already in index.html */
+/* @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap'); */
+
+/* --- Custom Styles for Luxurious Navbar --- */
+
+/* Main Navbar Styling */
+.navbar-custom {
+  background-color: #2c2f33;
+  /* Darker charcoal base */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  /* Subtle bottom border */
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+/* Brand/Logo Styling */
+.navbar-custom .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.8rem;
+  /* Slightly larger for prominence */
+  color: #ffc107;
+  /* Bootstrap 'warning' gold */
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar-custom .navbar-brand:hover {
+  color: #ffe082;
+  /* Lighter gold on hover */
+}
+
+/* Navigation Links */
+.navbar-custom .nav-link {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  /* Slightly muted white */
+  margin-right: 1.2rem;
+  /* More space between links */
+  position: relative;
+  transition: color 0.3s ease-in-out, transform 0.2s ease-out;
+  padding-left: 0.5rem;
+  /* Add some padding for better hover effect */
+  padding-right: 0.5rem;
+}
+
+/* Active NavLink Styling */
+.navbar-custom .nav-link.active {
+  color: #ffc107 !important;
+  /* Gold for active link */
+  font-weight: 600;
+  /* Slightly bolder for active */
+}
+
+.navbar-custom .nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0.5rem;
+  /* Match padding-left */
+  right: 0.5rem;
+  /* Match padding-right */
+  bottom: -5px;
+  /* Position below text */
+  height: 2px;
+  background-color: #ffc107;
+  transform: scaleX(1);
+  /* Ensure it's fully visible */
+  transition: transform 0.3s ease-in-out;
+}
+
+
+/* Hover effect for NavLinks */
+.navbar-custom .nav-link:not(.active):hover {
+  color: #ffc107;
+  /* Gold on hover */
+  transform: translateY(-2px);
+  /* Subtle lift effect */
+}
+
+.navbar-custom .nav-link:not(.active)::after {
+  content: '';
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: -5px;
+  height: 2px;
+  background-color: #ffc107;
+  transform: scaleX(0);
+  /* Hidden by default */
+  transition: transform 0.3s ease-in-out;
+}
+
+.navbar-custom .nav-link:not(.active):hover::after {
+  transform: scaleX(1);
+  /* Expand on hover */
+}
+
+
+/* Search Form Styling */
+.navbar-custom .form-control {
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.navbar-custom .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-custom .form-control:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+  /* Gold glow on focus */
+  background-color: #2c2f33;
+  /* Keep background dark on focus */
+  color: #ffffff;
+}
+
+.navbar-custom .btn-outline-warning {
+  border-color: #ffc107;
+  color: #ffc107;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.navbar-custom .btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #2c2f33;
+  /* Dark text on gold hover */
+}
+
+/* Adjustments for Toggler Icon (Hamburger) */
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 193, 7, 0.7%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-dark .navbar-toggler {
+  border-color: rgba(255, 193, 7, 0.7);
+}
+
+/* src/Pages/HomePage.css */
+
+.homepage-wrapper {
+  background-color: #212529;
+  /* Dark background for the whole page */
+  min-height: calc(100vh - 56px);
+  /* Adjust based on navbar height */
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1920x800/212529/ffc107?text=Pariyani+Legacy+Hero') center center / cover no-repeat;
+  height: 85vh;
+  /* Adjust height as needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  /* To handle any overflow from animations */
+}
+
+/* Optional: Add some subtle animations for titles */
+.hero-section h1.animate__fadeInDown {
+  animation-duration: 1.5s;
+}
+
+.hero-section p.animate__fadeInUp {
+  animation-duration: 1.5s;
+  animation-delay: 0.5s;
+}
+
+.hero-section .btn.animate__zoomIn {
+  animation-duration: 1s;
+  animation-delay: 1s;
+}
+
+/* Card Styling */
+.product-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(255, 193, 7, 0.2);
+}
+
+/* Image Container with Shimmer Effect */
+.image-container {
+  position: relative;
+  overflow: hidden;
+  height: 500px;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-image:hover {
+  transform: scale(1.05);
+}
+
+/* Optional: Add a subtle shimmer on hover */
+.image-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  transition: all 0.7s ease;
+}
+
+.image-container:hover::before {
+  left: 125%;
+}
+
+/* Text and Details Styling */
+.product-card .card-body {
+  padding: 2.5rem;
+}
+
+.product-card .card-title {
+  letter-spacing: 2px;
+}
+
+.product-card .card-text.lead {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.product-details-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.product-details-list li:last-child {
+  border-bottom: none;
+}
+
+.product-details-list strong {
+  color: #ffc107;
+}
+
+/* Button Styling */
+.add-to-cart-btn {
+  border-radius: 50px;
+  font-weight: bold;
+  padding: 0.75rem 2.5rem;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #e0a800;
+  border-color: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+}
+
+.add-to-cart-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
